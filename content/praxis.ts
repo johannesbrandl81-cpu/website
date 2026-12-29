@@ -47,7 +47,7 @@ export const praxis: Praxis = {
   domain: "https://neurologie-praxistempelhof.de",
   doctolib: "https://www.doctolib.de/neurologie/berlin/johannes-brandl",
   telefon: "030 7522756",
-  email: "info@praxistempelhof.de",
+  email: "neurologie@praxistempelhof.de",
   sprechzeiten: [
     { tag: "Montag", zeit: "9 bis 12 Uhr und 15 bis 18 Uhr" },
     { tag: "Dienstag", zeit: "9 bis 12 Uhr und 15 bis 18 Uhr" },
