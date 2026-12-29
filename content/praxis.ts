@@ -44,7 +44,7 @@ export const praxis: Praxis = {
   plz: "12103",
   ort: "Berlin",
   stadtteil: "Tempelhof",
-  domain: "https://neurologie-praxistempelhof.de",
+  domain: "https://www.neurologie-praxistempelhof.de",
   doctolib: "https://www.doctolib.de/neurologie/berlin/johannes-brandl",
   telefon: "030 7522756",
   email: "neurologie@praxistempelhof.de",

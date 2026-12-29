@@ -111,7 +111,7 @@ Solange keine Telefonnummer eingetragen ist, zeigt die mobile Buchungsleiste nur
 **Im Code umgesetzt:**
 
 - **Titel und Beschreibung je Seite** in `content/seo.ts`, mit Ort und Suchbegriff. Unterseiten bekommen automatisch " | Neurologische Praxis Tempelhof" angehängt.
-- **Kanonische Adresse** je Seite (`alternates.canonical`). Google wertet nur die echte Domain, nicht www, Vercel-Adressen oder `?farbe=braun`.
+- **Kanonische Adresse** je Seite (`alternates.canonical`). Google wertet nur die Hauptadresse mit www, nicht die Variante ohne www, Vercel-Adressen oder `?farbe=braun`.
 - **Vorschau-Deployments gesperrt:** Auf Vercel-Vorschauen (`VERCEL_ENV` ungleich `production`) liefert `robots.txt` "Disallow: /" und jede Seite `noindex`. Die Produktion bleibt indexierbar.
 - **Impressum und Datenschutz** stehen auf `noindex` und fehlen in der Sitemap.
 - **Vorschaubild zum Teilen** (WhatsApp, LinkedIn, Facebook, X): `app/opengraph-image.tsx`, wird beim Build erzeugt. Bewusst ohne KI-Bild.
@@ -125,9 +125,9 @@ Solange keine Telefonnummer eingetragen ist, zeigt die mobile Buchungsleiste nur
 **Außerhalb des Codes (offen):**
 
 - [ ] **Google Unternehmensprofil** anlegen oder übernehmen (Kategorie "Neurologe"). Name, Adresse, Telefon und Sprechzeiten genau wie auf der Website, Website-Link setzen, Fotos hochladen. Wichtigster Hebel für die lokale Suche.
-- [ ] **Google Search Console:** Domain per DNS-Eintrag bei IONOS bestätigen, `https://neurologie-praxistempelhof.de/sitemap.xml` einreichen. Optional Bing Webmaster Tools.
+- [ ] **Google Search Console:** Domain per DNS-Eintrag bei IONOS bestätigen, `https://www.neurologie-praxistempelhof.de/sitemap.xml` einreichen. Optional Bing Webmaster Tools.
 - [ ] **Einheitliche Einträge** bei Doctolib, Jameda, KV Berlin und Ärztekammer: gleiche Schreibweise von Name, Adresse und Telefon, Link zur Website.
-- [ ] **Vercel Domains:** `www.neurologie-praxistempelhof.de` als Weiterleitung auf `neurologie-praxistempelhof.de` einrichten (Settings → Domains, "Redirect to").
+- [x] **Vercel Domains:** `neurologie-praxistempelhof.de` leitet auf die Hauptadresse `www.neurologie-praxistempelhof.de` um. `domain` in `content/praxis.ts` muss dazu passen.
 - [ ] Vor dem Livegang alle Platzhalter in eckigen Klammern füllen, sonst indexiert Google sie mit.
 - [ ] Geokoordinaten der Praxis in die strukturierten Daten aufnehmen (optional, Google ermittelt sie auch aus der Adresse).
 
