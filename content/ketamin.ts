@@ -40,7 +40,7 @@ export const ketamin = {
   wasIst:
     "Ketamin ist ein Arzneistoff, der seit vielen Jahrzehnten in der Anästhesie und Notfallmedizin eingesetzt wird. In deutlich niedrigerer Dosierung wird es als Infusion auch in der Behandlung psychischer Erkrankungen und bestimmter Schmerzerkrankungen angewendet.",
 
-  /** Text von Dr. Brandl (Oktober 2026), wörtlich übernommen. */
+  /** Text von Dr. Brandl (Oktober 2026), Korrekturen freigegeben im Dezember 2026. */
   wirkung: {
     titel: "Wie wirkt die Ketamintherapie?",
     einleitung:
@@ -62,7 +62,7 @@ export const ketamin = {
         },
         {
           stichwort: "Kurze Verweildauer, nachhaltiger Effekt",
-          text: "Der Körper baut den Wirkstoff bereits nach wenigen Stunden vollständig ab, während die positiven strukturellen Veränderungen im Gehirn anhalten. Dauerhafte Nebenwirkungen sind bei dieser kontrollierten Anwendung praktisch nicht bekannt.",
+          text: "Der Körper baut den Wirkstoff bereits nach wenigen Stunden vollständig ab, während die positiven strukturellen Veränderungen im Gehirn anhalten.",
         },
       ],
     },
@@ -90,7 +90,7 @@ export const ketamin = {
         },
         {
           stichwort: "Maximale Sicherheit bei unangenehmen Effekten",
-          text: "Sollten während der Reise unerwartet zu intensive oder unangenehme Emotionen auftreten, kann die Infusion jederzeit sofort gestoppt werden. Da Ketamin im Blut extrem schnell abgebaut wird, lässt die Wirkung nach dem Stopp innerhalb von nur einer Minute nach und ist komplett verschwunden. Sie behalten also zu jedem Zeitpunkt die volle Kontrolle über den Prozess.",
+          text: "Sollten während der Reise unerwartet zu intensive oder unangenehme Emotionen auftreten, kann die Infusion jederzeit sofort gestoppt werden. Da Ketamin im Blut extrem schnell abgebaut wird, klingt die Wirkung nach dem Stopp in der Regel nach wenigen Minuten ab. Sie behalten also zu jedem Zeitpunkt die volle Kontrolle über den Prozess.",
         },
       ],
     },
@@ -106,7 +106,6 @@ export const ketamin = {
     "Zwangsstörungen (OCD)",
     "Angststörungen",
     "Chronische Schmerzen",
-    "Suchterkrankungen",
     "Long-Covid",
     "Fatigue-Syndrome und ME/CFS",
   ],
@@ -141,16 +140,15 @@ export const ketamin = {
     "Abhängigkeitserkrankungen (Prüfung im Einzelfall)",
   ],
 
-  /** Text von Dr. Brandl (Oktober 2026), wörtlich übernommen. */
+  /** Text von Dr. Brandl (Oktober 2026), Korrekturen freigegeben im Dezember 2026. */
   vertraeglichkeit: {
     titel: "Verträglichkeit, Nebenwirkungen und Risiken",
     einleitung: [
-      "Die ketamingestützte Psychotherapie ist eine hochmoderne und wissenschaftlich fundierte Behandlungsmethode, die eine qualitativ hochwertige, individuell angepasste Therapie ermöglicht und Betroffenen neue Hoffnung auf Heilung und Besserung geben kann.",
       "Ketamininfusionen sind in der Regel sehr gut verträglich. Dennoch gilt es, folgende Punkte zu beachten:",
     ],
     begleiterscheinungen: {
       titel: "Mögliche Begleiterscheinungen",
-      text: "Zu den vorübergehenden Nebenwirkungen können ein kurzzeitiger Blutdruckanstieg, Übelkeit, Erbrechen, Schwindel oder Kopfschmerzen gehören. Diese Symptome klingen in der Regel unmittelbar nach dem Ende der Infusion von selbst wieder ab.",
+      text: "Zu den vorübergehenden Nebenwirkungen können ein kurzzeitiger Blutdruckanstieg, Übelkeit, Erbrechen, Schwindel oder Kopfschmerzen gehören. Diese Symptome klingen in der Regel unmittelbar nach dem Ende der Infusion von selbst wieder ab. Bei häufiger oder längerer Anwendung sind Risiken wie Abhängigkeit und Schäden an den Harnwegen beschrieben. Deshalb prüfen wir regelmäßig Nutzen und Risiken.",
     },
     steuerung: {
       titel: "Sicherheit durch Infusionssteuerung",
