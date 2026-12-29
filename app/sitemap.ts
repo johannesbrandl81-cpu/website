@@ -9,7 +9,7 @@ import { praxis } from "@/content/praxis";
 const seiten: { pfad: string; geaendert: string }[] = [
   { pfad: "", geaendert: "2026-10-07" },
   { pfad: "/untersuchungen", geaendert: "2026-10-07" },
-  { pfad: "/ketamintherapie", geaendert: "2026-10-07" },
+  { pfad: "/ketamintherapie", geaendert: "2026-12-29" },
   { pfad: "/kosten", geaendert: "2026-10-07" },
   { pfad: "/studien", geaendert: "2026-10-07" },
 ];

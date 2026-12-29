@@ -46,7 +46,7 @@ export const leistungen: Leistung[] = [
   {
     id: "ketamintherapie",
     titel: "Ketamintherapie",
-    text: "Ketamin als Infusion, ärztlich durchgeführt und überwacht, mit psychotherapeutischer Begleitung.",
+    text: "Ketamin als Infusion, ärztlich durchgeführt und überwacht, auf Wunsch mit psychotherapeutischer Begleitung.",
     posten: [
       { name: "Vorgespräch", preis: "ca. 90 Euro" },
       { name: "Ketamin-Infusion", preis: "ca. 210 Euro" },

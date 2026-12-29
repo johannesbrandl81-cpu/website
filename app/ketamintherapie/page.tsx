@@ -53,10 +53,11 @@ export default function KetamintherapieSeite() {
     },
     {
       nr: "04",
-      titel: "Begleitung",
+      titel: "Begleitung auf Wunsch",
       text: (
         <>
-          Begleitend finden Gespräche mit <Wert wert={pt.name} platzhalter="Name der Psychotherapeutin" /> statt.
+          Wenn Sie sich für die psychotherapeutische Begleitung entscheiden, finden zusätzlich Gespräche mit{" "}
+          <Wert wert={pt.name} platzhalter="Name der Psychotherapeutin" /> statt.
         </>
       ),
     },
@@ -88,7 +89,7 @@ export default function KetamintherapieSeite() {
             </nav>
             <Eyebrow>Selbstzahlerleistung</Eyebrow>
             <h1 className="font-serif text-[40px] leading-[1.05] font-normal tracking-[-0.01em] md:text-[58px]">
-              Ketamin-gestützte Psychotherapie
+              Ketamintherapie in Berlin-Tempelhof
             </h1>
             <p className="text-lg leading-relaxed text-ink-2">{ketamin.einleitung}</p>
             <div className="mt-1 flex flex-col gap-3 sm:flex-row">
@@ -108,6 +109,22 @@ export default function KetamintherapieSeite() {
             />
             <KiEtikett />
           </figure>
+        </Container>
+      </section>
+
+      {/* Zwei Behandlungswege */}
+      <section className="border-t border-hair bg-sand py-14 md:py-[88px]">
+        <Container className="flex flex-col gap-8">
+          <h2 className="font-serif text-3xl leading-tight font-normal md:text-[42px]">{ketamin.wege.titel}</h2>
+          <div className="grid gap-5 md:grid-cols-2 md:gap-6">
+            {ketamin.wege.optionen.map((o) => (
+              <Kasten key={o.titel} titel={o.titel}>
+                <p className="text-[17px] leading-relaxed text-ink-2">{o.text}</p>
+                <Punktliste punkte={o.punkte} />
+              </Kasten>
+            ))}
+          </div>
+          <p className="text-lg leading-relaxed text-ink-2">{ketamin.wege.hinweis}</p>
         </Container>
       </section>
 
@@ -189,7 +206,7 @@ export default function KetamintherapieSeite() {
         <Container>
           <Eyebrow>Ihre Ansprechpartner</Eyebrow>
           <h2 className="mt-3 max-w-3xl font-serif text-3xl leading-tight font-normal md:text-[42px]">
-            Ärztliche Behandlung und psychotherapeutische Begleitung
+            Ärztliche Behandlung und, auf Wunsch, psychotherapeutische Begleitung
           </h2>
           <p className="mt-4 max-w-3xl text-lg leading-relaxed text-ink-2">{ketamin.begleitung}</p>
           <div className="mt-10 grid gap-6 md:grid-cols-2 md:gap-8">

@@ -8,7 +8,34 @@
 
 export const ketamin = {
   einleitung:
-    "In unserer Praxis erhalten Sie Ketamin als Infusion. Die Behandlung wird ärztlich durchgeführt und überwacht und von einer Psychotherapeutin begleitet. Ob sie für Sie in Frage kommt, besprechen wir in einem persönlichen Vorgespräch.",
+    "In unserer Praxis erhalten Sie Ketamin als Infusion, ärztlich durchgeführt und überwacht. Sie können die Infusionen allein oder zusammen mit einer psychotherapeutischen Begleitung wahrnehmen. Was für Sie in Frage kommt, besprechen wir im Vorgespräch.",
+
+  /** Die beiden Behandlungswege, gleichwertig dargestellt (Dezember 2026). */
+  wege: {
+    titel: "Zwei Möglichkeiten der Behandlung",
+    optionen: [
+      {
+        titel: "Ketamininfusionen",
+        text: "Für Patientinnen und Patienten, die bereits in Behandlung sind oder schon Psychotherapie gemacht haben und keine weitere beginnen möchten.",
+        punkte: [
+          "Ärztliches Vorgespräch und Prüfung der Eignung",
+          "Anzahl und Abstände der Infusionen nach individueller Absprache",
+          "Regelmäßige Besprechung, ob die Behandlung Ihnen hilft",
+          "Eine laufende Behandlung können Sie fortführen, auf Wunsch stimmen wir uns ab",
+        ],
+      },
+      {
+        titel: "Ketamininfusionen mit psychotherapeutischer Begleitung",
+        text: "Für alle, die das Erlebte vertiefen und einordnen möchten.",
+        punkte: [
+          "Alle Leistungen der Infusionsbehandlung",
+          "Vorbereitung, Begleitung und Integration mit Stella Savelsberg, Psychologische Psychotherapeutin",
+          "Auch ergänzend zu einer laufenden Psychotherapie möglich",
+        ],
+      },
+    ],
+    hinweis: "Sie sind unsicher, welcher Weg zu Ihnen passt? Das klären wir gemeinsam im Vorgespräch.",
+  },
 
   wasIst:
     "Ketamin ist ein Arzneistoff, der seit vielen Jahrzehnten in der Anästhesie und Notfallmedizin eingesetzt wird. In deutlich niedrigerer Dosierung wird es als Infusion auch in der Behandlung psychischer Erkrankungen und bestimmter Schmerzerkrankungen angewendet.",
@@ -103,7 +130,7 @@ export const ketamin = {
   },
 
   begleitung:
-    "Die Ketamintherapie wird in unserer Praxis psychotherapeutisch begleitet. So können Erfahrungen während und nach den Infusionen besprochen und eingeordnet werden.",
+    "Auf Wunsch wird die Ketamintherapie psychotherapeutisch begleitet. So können Erfahrungen während und nach den Infusionen besprochen und eingeordnet werden. Die Begleitung ist keine Voraussetzung für die Infusionsbehandlung.",
 
   keineBehandlung: [
     "Nicht eingestellter Bluthochdruck",

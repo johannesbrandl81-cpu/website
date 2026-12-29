@@ -19,7 +19,7 @@ export const seo = {
   ketamintherapie: {
     titel: "Ketamintherapie in Berlin",
     beschreibung:
-      "Ketamintherapie bei Depression in Berlin-Tempelhof: als Infusion ärztlich durchgeführt und überwacht, psychotherapeutisch begleitet. Ablauf und Kosten.",
+      "Ketamintherapie bei Depression in Berlin-Tempelhof: Infusionen ärztlich überwacht, auf Wunsch mit psychotherapeutischer Begleitung. Ablauf und Kosten.",
   },
   kosten: {
     titel: "Kosten für Selbstzahler",

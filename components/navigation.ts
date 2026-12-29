@@ -17,7 +17,7 @@ export const navigation: NavEintrag[] = [
     label: "Selbstzahler",
     kinder: [
       { href: "/#leistungen", label: "Selbstzahlerleistungen", hinweis: "Botulinumtoxin, Infusionen, Nurosym und mehr" },
-      { href: "/ketamintherapie", label: "Ketamintherapie", hinweis: "Mit psychotherapeutischer Begleitung" },
+      { href: "/ketamintherapie", label: "Ketamintherapie", hinweis: "Infusionen, auf Wunsch psychotherapeutisch begleitet" },
       { href: "/kosten", label: "Kosten", hinweis: "Preise nach GOÄ" },
     ],
   },
